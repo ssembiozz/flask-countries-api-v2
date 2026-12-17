@@ -7,7 +7,7 @@ from uuid import uuid4
 from flask import Flask, request, jsonify, redirect
 from flask_restx import Api, Resource, fields
 
-VERIFY_TOKEN = 'TUSUR-YATSYNA-20261110-96089583'
+VERIFY_TOKEN = 'TUSUR-YATSYNA-20261215-60062A5E'
 app = Flask(__name__)
 app.config['DB_PATH'] = os.environ.get('DB_PATH', 'countries.sqlite3')
 api = Api(app, title='Страны: язык и население API', version='2.0', doc='/swagger/')
